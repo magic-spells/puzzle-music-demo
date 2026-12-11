@@ -18,7 +18,7 @@ pretending to be the real thing.
 
 ## Run it
 
-Built on Puzzle 0.10, which needs Node 24 or later.
+Built on Puzzle 0.11, which needs Node 24 or later.
 
 ```bash
 npm install
