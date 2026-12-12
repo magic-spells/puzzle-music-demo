@@ -10,13 +10,13 @@
     "deploy": "npm run build && wrangler deploy"
   },
   "dependencies": {
-    "@magic-spells/morph-engine": "^0.4.2",
+    "@magic-spells/morph-engine": "^0.4.3",
     "@magic-spells/puzzle": "^0.11.0"
   },
   "devDependencies": {
     "@tailwindcss/cli": "^4.3.5",
     "tailwindcss": "^4.3.5",
-    "wrangler": "^4.171.0"
+    "wrangler": "^4.173.1"
   },
   "type": "module",
   "engines": {
